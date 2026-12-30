@@ -1,0 +1,4 @@
+/offline/
+.env*
+.vercel/
+node_modules/

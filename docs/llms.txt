@@ -1,0 +1,28 @@
+# Birthday letters for my wife | Aik-Din
+
+> Read the public letters, Urdu poetry, translations and captioned images without JavaScript.
+
+- [Page 1](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=1&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=1&format=image)
+- [Page 2](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=2&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=2&format=image)
+- [Page 3](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=3&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=3&format=image)
+- [Page 4](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=4&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=4&format=image)
+- [Page 5](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=5&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=5&format=image)
+- [Page 6](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=6&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=6&format=image)
+- [Page 7](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=7&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=7&format=image)
+- [Page 8](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=8&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=8&format=image)
+- [Page 9](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=9&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=9&format=image)
+- [Page 10](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=10&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=10&format=image)
+- [Page 11](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=11&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=11&format=image)
+- [Page 12](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=12&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=12&format=image)
+- [Page 13](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=13&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=13&format=image)
+- [Page 14](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=14&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=14&format=image)
+- [Page 15](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=15&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=15&format=image)
+- [Page 16](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=16&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=16&format=image)
+- [Page 17](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=17&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=17&format=image)
+- [Page 18](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=18&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=18&format=image)
+- [Page 19](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=19&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=19&format=image)
+- [Page 20](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=20&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=20&format=image)
+- [Page 21](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=21&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=21&format=image)
+- [Page 22](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=22&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=22&format=image)
+- [Page 23](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=23&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=23&format=image)
+- [Page 24](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=24&format=text) · [Illustration](https://with-love-birthday-book-2vsl.arcada.app/api/read?receiver=wife&page=24&format=image)

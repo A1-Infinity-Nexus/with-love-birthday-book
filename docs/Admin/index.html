@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#070515"><meta name="birthday-receiver" content="wife"><title>Admin · Aik-Din</title><meta name="birthday-edition" content="chaandni-aur-gulab"><meta name="description" content="An illustrated birthday book by Aik-Din.">
+<meta name="robots" data-export content="noindex, nofollow, noarchive, noimageindex">
+
+<link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="../aik-din.css"><style>#root:not(:empty)+#boot{display:none}#boot{box-sizing:border-box;min-height:100vh;display:grid;align-content:center;justify-items:center;text-align:center;padding:24px;background:#100921;color:#ffe5ac;font:17px/1.6 system-ui,sans-serif}#boot strong{font:italic 38px Georgia,serif}#boot p{max-width:36em;margin:12px auto}#boot a{color:white;text-decoration:underline}</style></head><body>
+<div id="root"></div><div id="boot" role="status"><strong>Aik-Din</strong><p>Opening your birthday book…</p><noscript>Enable JavaScript in Chrome or Edge, then reload this page.</noscript></div>
+
+<script>
+(function(){
+  const local=location.protocol==='file:', root=new URL('../',document.baseURI).href;
+  if(local && 1>1 && !location.hash)location.hash='Aik-Din/1';
+  if(local && '../'!=='./'){
+    const base=document.createElement('base');base.href=root;document.head.prepend(base);
+  }
+  const note=document.querySelector('#boot p');
+  function help(){
+    note.textContent=local?'Use Extract All on the entire ZIP. Keep docs and offline next to index.html.':'Check the uploaded files and the HTTPS backend address in site-config.js.';
+    if(local&&!document.querySelector('#boot a')){
+      const link=document.createElement('a');link.href=root+'../offline/index.html';link.textContent='Open the backup reader';note.after(link);
+    }
+  }
+  function load(path,ready){
+    const tag=document.createElement('script');
+    if(path==='site-config.js')tag.id='aik-din-site';
+    tag.src=root+path;tag.onerror=help;tag.onload=ready;document.head.append(tag);
+  }
+  if(local){note.textContent='Admin needs the live server. Connect to the internet to sign in.';const link=document.createElement('a');link.href="https://with-love-birthday-book-2vsl.arcada.app/Admin";link.textContent='Open online Admin';note.after(link);return;}
+  window.addEventListener('error',function(){if(!document.getElementById('root').firstChild)help();});
+  window.setTimeout(function(){if(!document.getElementById('root').firstChild)help();},5000);
+  load(local?'../offline/book-data.js':'site-config.js',function(){
+    if(local?!document.getElementById('birthday-data'):!/^https:\/\/[^/]+\/?$/.test(document.getElementById('aik-din-site').dataset.api||''))return help();
+    load('aik-din.js',function(){});
+  });
+})();
+</script></body></html>
